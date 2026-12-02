@@ -60,7 +60,7 @@ Open after rev2.2:
 | Counterbore for M3 button heads | Ø5.8 on the drawing, Ø6.0 proposed (an ISO 7380 M3 head is up to 5.7 mm) |
 | Drawing in Onshape | title block reads "OpenDrone Frame 3""; gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
 | Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. The M4-0 values (hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97) are still to be confirmed with the supplier. The Onshape Part Studio `Insert M3 (provisional)` is not yet replaced by the nuts |
-| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev B (founder decision 2026-10-26): one pad for both frames, 15.5 x 93.1 x 2.0 mm, black silicone 50 Shore A, logo debossed 0.5 mm, 3M adhesive back, compression moulded. The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`); the 3" will use the same pad. |
+| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02): one pad for both frames, 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`); the 3" uses the same pad. |
 | Grommet M3 | size and hardness open |
 
 ## rev2
