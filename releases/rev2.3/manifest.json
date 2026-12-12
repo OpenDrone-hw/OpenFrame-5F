@@ -1,0 +1,158 @@
+{
+ "files": [
+  {
+   "path": "step/Airtag-Antenna-mount.step",
+   "sha256": "7f013114cb9dfcadf74b13da7a40c0ff0cc4f466c93a62c81c5bae69746dbdb5"
+  },
+  {
+   "path": "step/Arm.step",
+   "sha256": "33ccbeac24bf4d7076e954f0d40e073cd8818c39ee762b88aa7e7fc42a602580"
+  },
+  {
+   "path": "step/Base-Bot.step",
+   "sha256": "8a1f9dea43afcc494a08c6979cde32b5c0e6dc7ea711c7e4c05fc3f699bd85ac"
+  },
+  {
+   "path": "step/Base-Top.step",
+   "sha256": "e153727498aa29e73c85e347c862c3db9e96a5cf94e926c5bb5d9c4e916f4c5d"
+  },
+  {
+   "path": "step/Boot-L.step",
+   "sha256": "7d40d0358ca5bd99423f62f666881475fea779e0ef87f9f7cde96b17f828f3e1"
+  },
+  {
+   "path": "step/Boot-R.step",
+   "sha256": "98509d8613c7613801d3e4feacaf7acf046180a51b6e8c860f1b6d430794de0c"
+  },
+  {
+   "path": "step/Bumper.step",
+   "sha256": "f7562b10c090e0fd8ef3fde47b45834a80b9abcfe425a4699c98807b480a1e70"
+  },
+  {
+   "path": "step/Cam-Mount-L.step",
+   "sha256": "cd258272d6139904810fc5468db9fc07ac310ad0e9fd91f4ed2cd00d57a7469d"
+  },
+  {
+   "path": "step/Cam-Mount-R.step",
+   "sha256": "610e8abdcfd7646022c5a2332609ef5b1af66c385bb3007956d5aec7a27bedf4"
+  },
+  {
+   "path": "step/Cross.step",
+   "sha256": "bebfe93c13bb82923646dee3df23f77e1b10914fe2e45fa92d1198c1358414aa"
+  },
+  {
+   "path": "step/Standoff-M3-F-F-20-OD5.step",
+   "sha256": "68264e56a7738c97aff3587552a818a7158b3bfcbf8acc6c196767b71bf40f64"
+  },
+  {
+   "path": "step/Standoff-L.step",
+   "sha256": "997bf910fd7fa22abcceb7f6e2c97f557010f72472c25574196e58fad2211628"
+  },
+  {
+   "path": "step/Standoff-R.step",
+   "sha256": "136e1378566e1b8dcc057cb7e0c687fd8a945f0a42205402927788df5771e388"
+  },
+  {
+   "path": "step/Top.step",
+   "sha256": "522e96438e6fe24b2240cdf3f6b6d4bead22c1936fad6130503d15f131add686"
+  },
+  {
+   "path": "step/bando-boot.step",
+   "sha256": "651a50626bf6ca5154b465908fcca8e4b83f414e0c1b178cda8222054da62427"
+  }
+ ],
+ "document": {
+  "id": "78e093d02798373a79bc68d0",
+  "name": "OpenDrone-V2"
+ },
+ "workspace": {
+  "id": "3daf02a5ffa1a96f3c1c9d91",
+  "name": "reviewer units 5in"
+ },
+ "version": {
+  "id": "40d43d872664ec8f0583cf28",
+  "name": "OpenFrame-5F rev2.3",
+  "created": "2026-12-12",
+  "label": "rev2.3"
+ },
+ "parts": [
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Airtag-Antenna mount",
+   "path": "step/Airtag-Antenna-mount.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Arm",
+   "path": "step/Arm.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Base-Bot",
+   "path": "step/Base-Bot.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Base-Top",
+   "path": "step/Base-Top.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Boot-L",
+   "path": "step/Boot-L.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Boot-R",
+   "path": "step/Boot-R.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Bumper",
+   "path": "step/Bumper.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cam-Mount-L",
+   "path": "step/Cam-Mount-L.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cam-Mount-R",
+   "path": "step/Cam-Mount-R.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cross",
+   "path": "step/Cross.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff M3 F-F 20 OD5",
+   "path": "step/Standoff-M3-F-F-20-OD5.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff-L",
+   "path": "step/Standoff-L.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff-R",
+   "path": "step/Standoff-R.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Top",
+   "path": "step/Top.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "bando boot",
+   "path": "step/bando-boot.step"
+  }
+ ],
+ "exported_at": "2026-12-12",
+ "tool": "onshape_release.py manifest format; exported through the browser session (Onshape API quota spent)",
+ "note": "Parts of the frame Part Studio as printed for the reviewer kits. The CNC carbon, CNC aluminium and bought parts are geometrically identical to rev2.2; only TPU parts changed. No drawing: the CNC parts are unchanged, their drawing is releases/rev2.2/drawings. VTX-Mount and anti-slip pad are not in this version's frame Part Studio; their rev2.2 exports apply."
+}

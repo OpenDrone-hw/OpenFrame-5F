@@ -7,7 +7,7 @@ for every count below unless a row says otherwise.
 
 ```mermaid
 flowchart LR
-  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F and G"] --> R3["rev2.2<br/>2026-10-24<br/>final CNC and hardware"]
+  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F and G"] --> R3["rev2.2<br/>2026-10-24<br/>final CNC and hardware"] --> R4["rev2.3<br/>2026-12-12<br/>TPU as printed"]
 ```
 
 | Rev | Onshape version | Microversion | State of | Used for |
@@ -15,8 +15,23 @@ flowchart LR
 | rev1 | `OpenFrame-5F rev1` | `cf22b54cac77cb39826ba49c` | 2026-07-05 17:21 UTC | the first CNC sample frames, cut from these files |
 | rev2 | `OpenFrame-5F rev2` | `37189c0adbdf9f2badcc886d` | 2026-10-20 | quoted for the first production frame batch, not ordered on 2026-10-24 (handoff packages rev F and rev G, the 5" parts are the same in both) |
 | rev2.2 | `fixed and standardised` (branch `5in-fixes`) | `87dee3a021abd49e11b659d6` | 2026-10-24 10:54 UTC | final CNC carbon, CNC aluminium and bought hardware. [`releases/rev2.2/`](releases/rev2.2) |
+| rev2.3 | `OpenFrame-5F rev2.3` (branch `reviewer units 5in`) | not recorded (browser export) | 2026-12-12 | TPU parts as printed for the reviewer kits. [`releases/rev2.3/`](releases/rev2.3) |
 
 rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
+
+## rev2.3
+
+The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
+version `OpenFrame-5F rev2.3` of the branch `reviewer units 5in`, exported through the
+browser. Geometry compared with rev2.2 (STEP, 2026-12-12): every CNC carbon,
+CNC aluminium and bought part is unchanged.
+
+| Change from rev2.2 | Detail |
+|---|---|
+| Cam-Mount-L/R | lip along one edge and a second slot; volume 1.45 to 1.86 cm3 |
+| Bumper | small change; volume 6.80 to 6.83 cm3 |
+| bando boot | new TPU part |
+| VTX-Mount, anti-slip pad | not in this version's frame Part Studio; the rev2.2 exports apply |
 
 ## rev2.2
 
