@@ -7,7 +7,7 @@ Top,part,carbon,1,Carbon fiber epoxy (61%),2.5,,,CNC carbon plate,ACC-FRM-TOP-5,
 Standoff-L,part,aluminium,1,Aluminum,7,,,CNC aluminium,,JsD,camera side plate
 Standoff-R,part,aluminium,1,Aluminum,7,,,CNC aluminium,,J/D,camera side plate
 Standoff M3 F-F 20 OD5,part,bought,4,Aluminum,,,,"bought (7075 round, M3 F-F)",,J+D,standoff
-anti-slip pad,part,moulded,1,,,,,moulded silicone,,RLED,pad
+anti-slip pad,part,cut sheet,1,silicone sheet 30 to 40 Shore A,3.0,,15.5 x 93.1,cut from sheet with 3M adhesive back,ACC-FRM-PAD-5,RLED,pad
 Airtag/Antenna mount,part,printed,1,,,,,"3D print, TPU",,RgBD,mount
 Boot-L,part,printed,2,,,,,"3D print, TPU",,REBD,arm boot
 Boot-R,part,printed,2,,,,,"3D print, TPU",,RZBD,arm boot
