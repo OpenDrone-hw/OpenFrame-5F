@@ -124,7 +124,7 @@ are still to be confirmed with the supplier.
 
 ## Printing the TPU parts
 
-STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A.
+STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A. The VTX mounts are the 3-inch rev2.3 parts: the VTX and camera mounts fit both frames.
 
 ## Hardware bag
 
