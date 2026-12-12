@@ -140,7 +140,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 16 | 18 | camera side plates, standoff ends |
 | `FAS-M3X6-BH` | ISO 7380-1 M3x6 | no | 2 | 4 | AirTag/antenna mount |
 | `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 2 | 4 | bumper option |
-| `FAS-M3X20-SHCS` | ISO 4762 M3x20 | no | 4 | 6 | stack |
+| `FAS-M3X22-SHCS` | ISO 4762 M3x22 | no | 4 | 6 | stack |
 | `FAS-NUT-M3-NYL` | ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
 | `GRM-M3-SIL50` | silicone grommet M3 |  | 8 | 8 | stack |
 | `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
