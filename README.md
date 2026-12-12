@@ -121,6 +121,10 @@ Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M4-0) are pressed into the
 middle plate by the carbon supplier, flush with the top face. The M4-0 values
 are still to be confirmed with the supplier.
 
+## Printing the TPU parts
+
+STL per printed part in [`print/rev2.2/`](print/rev2.2/), from the released rev2.2 model. Print in TPU 95A.
+
 ## Hardware bag
 
 <img src="images/kit.png" width="860" alt="OpenFrame-5F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
