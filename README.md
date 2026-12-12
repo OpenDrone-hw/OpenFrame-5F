@@ -171,7 +171,7 @@ revision (see [`CHANGELOG.md`](CHANGELOG.md)).
 |---|---|
 | Screws into nuts | arm M4x12 and centre M3x12 pass bottom plate 3.0 + arm or cross 6.0 + middle plate 3.0 = 12.0 mm: the tips end at the top face of the middle plate, flush with the M4-0 / M3-0 nut heads (head 0.05 mm proud to 0.20 mm below the top face); the ESC is 2.4 mm above the arm screws (from the 2026-10-24 model) |
 | Side plate screws | 3.0 to 3.5 mm of thread |
-| Stack | M3x20 with a thin nylon lock nut: 3.0 mm in the nut before the grommets are compressed; the grommets compress when tightened, so the tip reaches through the nylon ring |
+| Stack | M3x22 with a thin nylon lock nut (founder 2026-12-12; the model still has M3x20) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 | Model | one `Bumper` instance has no source part; `Cam-Mount-R` was placed in the assembly after the version (its STEP is in the release) |
 
