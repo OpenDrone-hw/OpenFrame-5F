@@ -12,7 +12,7 @@ incutec OpenDrone line. The 3" and 5" frames are separate repositories:
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-5F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
 The CNC carbon parts, the CNC aluminium camera side plates and the bought
-hardware are final in rev2.2. The printed TPU parts are preliminary. They are
+hardware are final in rev2.2. The printed TPU parts are
 printed by Incutec in black and PCB green. The aluminium camera side plates
 are anodised Pantone 7549 C (gold).
 
@@ -36,7 +36,7 @@ are anodised Pantone 7549 C (gold).
 flowchart LR
   R0["rev1<br/>2026-07-05<br/>first CNC samples, the only produced revision"] --> R1
   R1["rev2<br/>2026-10-20<br/>handoff packages rev F and rev G"] --> R2
-  R2["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware, next production"] --> R3
+  R2["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware"] --> R3
   R3["rev2.3<br/>2026-12-12<br/>TPU parts as printed for the reviewer kits"]
 ```
 
@@ -44,7 +44,7 @@ flowchart LR
 |---|---|---|---|
 | rev1 | 2026-07-05 | first CNC samples, the only produced revision | [`releases/rev1`](releases/rev1) |
 | rev2 | 2026-10-20 | handoff packages rev F and rev G | [`releases/rev2`](releases/rev2) |
-| rev2.2 | 2026-10-24 | final CNC parts and hardware, next production | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.2 | 2026-10-24 | final CNC parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts as printed for the reviewer kits; CNC and bought parts unchanged | [`releases/rev2.3`](releases/rev2.3) |
 
 Every revision is a named version in the Onshape document OpenDrone-V2, exported
@@ -70,7 +70,7 @@ model and printed in TPU); the process column is not from the model.
 flowchart TB
   SET["OpenFrame-5F set"] --> CF["CNC carbon"]
   SET --> AL["CNC aluminium side plates"]
-  SET --> TPU["TPU parts, preliminary"]
+  SET --> TPU["TPU parts"]
   SET --> KIT["Hardware bag"]
   SET --> PAD["Anti-slip pad"]
 ```
@@ -106,7 +106,7 @@ flowchart TB
 
 The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02): one pad for both frames, 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`); the 3" uses the same pad.
 
-**3D printed TPU (preliminary)**
+**3D printed TPU**
 
 | Part | Type | Qty | Thickness |
 |---|---|---|---|
@@ -172,7 +172,7 @@ revision (see [`CHANGELOG.md`](CHANGELOG.md)).
 |---|---|
 | Screws into nuts | arm M4x12 and centre M3x12 pass bottom plate 3.0 + arm or cross 6.0 + middle plate 3.0 = 12.0 mm: the tips end at the top face of the middle plate, flush with the M4-0 / M3-0 nut heads (head 0.05 mm proud to 0.20 mm below the top face); the ESC is 2.4 mm above the arm screws (from the 2026-10-24 model) |
 | Side plate screws | 3.0 to 3.5 mm of thread |
-| Stack | M3x22 with a thin nylon lock nut (founder 2026-12-12; the model still has M3x20) |
+| Stack | M3x22 with a thin nylon lock nut (the model has M3x20) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 | Model | one `Bumper` instance has no source part; `Cam-Mount-R` was placed in the assembly after the version (its STEP is in the release) |
 
@@ -182,8 +182,8 @@ From the drawing in Onshape and the rev2.2 frame parts specification (handoff pa
 
 | | |
 |---|---|
-| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The Onshape drawing still says H8 (3.000-3.010) |
-| M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule. The Onshape drawing still says H8 (4.000-4.010) |
+| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The Onshape drawing says H8 (3.000-3.010) |
+| M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule. The Onshape drawing says H8 (4.000-4.010) |
 | Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (M4 values to be confirmed with the supplier) |
 | Side plate tap drill | Ø2.5 (M3) |
 | Bolt-head counterbore | Ø5.8 (M3 ISO 7380; Ø6.0 proposed) |
@@ -192,7 +192,7 @@ Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
 the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm)
 and the production fit is agreed on the samples (spec 4.2). The Onshape drawing
-still gives 0.000-0.100 mm.
+gives 0.000-0.100 mm.
 
 ## Licence
 
