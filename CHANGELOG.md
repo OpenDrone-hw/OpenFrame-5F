@@ -1,23 +1,13 @@
 # OpenFrame-5F changelog
 
-Each revision is a named version in the Onshape document OpenDrone-V2,
-workspace 5", exported once to `releases/<rev>/` (STEP per part, drawing PDF,
-`manifest.json` with SHA-256 per file). Onshape is the source for geometry and
-for every count below unless a row says otherwise.
-
-```mermaid
-flowchart LR
-  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F and G"] --> R3["rev2.2<br/>2026-10-24<br/>final CNC and hardware"] --> R4["rev2.3<br/>2026-12-12<br/>TPU as printed"]
-```
+Each export directory includes the source version and SHA-256 checksums in `manifest.json`.
 
 | Rev | Onshape version | Microversion | State of | Used for |
 |---|---|---|---|---|
 | rev1 | `OpenFrame-5F rev1` | `cf22b54cac77cb39826ba49c` | 2026-07-05 17:21 UTC | the first CNC sample frames, cut from these files |
-| rev2 | `OpenFrame-5F rev2` | `37189c0adbdf9f2badcc886d` | 2026-10-20 | quoted for the first production frame batch, not ordered on 2026-10-24 (handoff packages rev F and rev G, the 5" parts are the same in both) |
-| rev2.2 | `fixed and standardised` (branch `5in-fixes`) | `87dee3a021abd49e11b659d6` | 2026-10-24 10:54 UTC | final CNC carbon, CNC aluminium and bought hardware. [`releases/rev2.2/`](releases/rev2.2) |
-| rev2.3 | `OpenFrame-5F rev2.3` (branch `reviewer units 5in`) | not recorded (browser export) | 2026-12-12 | TPU parts as printed for the reviewer kits. [`releases/rev2.3/`](releases/rev2.3) |
-
-rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
+| rev2 | `OpenFrame-5F rev2` | `37189c0adbdf9f2badcc886d` | 2026-10-20 | same machined parts in handoff packages rev F and rev G |
+| rev2.2 | [OpenFrame-5F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) (`5in-fixes`) | `c23f686912412e6e5cfb6598` | 2026-10-24 | [machined parts and hardware](releases/rev2.2/) |
+| rev2.3 | [OpenFrame-5F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) (`reviewer units 5in`) | Not recorded | 2026-12-12 | [TPU for reviewer kits](releases/rev2.3/) |
 
 ## rev2.3
 
@@ -31,25 +21,20 @@ CNC aluminium and bought part is unchanged.
 | Cam-Mount-L/R | lip along one edge and a second slot; volume 1.45 to 1.86 cm3 |
 | Bumper | small change; volume 6.80 to 6.83 cm3 |
 | bando boot | new TPU part |
-| VTX-Mount, anti-slip pad | not in this version's frame Part Studio; the rev2.2 exports apply |
+| VTX mount | The 5" Part Studio omits it. The [print set](print/rev2.3/) uses the shared 3" mounts. |
+| Anti-slip pad | Omitted from the Part Studio. See the [pad dimensions](README.md) for the cut part. |
 
 ## rev2.2
 
-The final state of every CNC carbon part, both CNC aluminium camera side
-plates and the bought hardware (founder, 2026-10-24). The printed TPU parts
-are preliminary: they fit the DJI O4 Pro only and will change for more video
-systems. Shipped TPU colours are black and PCB green, as in the CAD. The aluminium
-camera side plates are anodised Pantone 7549 C (gold).
-
-Made by the founder as version `fixed and standardised` of the Onshape branch
-`5in-fixes` (from rev2). Geometry compared with rev2 / handoff packages rev F
-and G (STEP, 2026-10-24): cross and bottom plate unchanged.
+The release manifest identifies the 24 October export used for the machined parts.
+It replaces the earlier export of the middle plate, both camera side plates and
+the drawing. The comparison below is with rev2 (packages rev F and G).
 
 | Change from rev2 | Detail |
 |---|---|
 | Top plate | holes added for future GPS mounts (GPS cut-out 14.4 x 7.0 mm in the rev2.2 specification) |
 | Arm | motor centre bore Ø6.0 becomes Ø7.0 (founder) |
-| Middle plate | the one Ø4.6 M3 insert hole becomes Ø4.5 like the other six. Superseded by the nut holes of the handoff package rev2.2 (below) |
+| Middle plate | Seven M3-0 and four M4-0 insert positions. See the insert dimensions below. |
 | Camera side plates (Standoff-L/R) | M3 tap drill Ø2.6 becomes Ø2.5 (the spec value) |
 | Arm screws | ISO 7380-1 M4x12: bottom plate 3.0 + arm 6.0 + middle plate 3.0 = 12.0 mm, so the tip ends at the top face of the middle plate (flush with the M4-0 nut head), 2.4 mm under the ESC. An M4x14 would end 0.37 mm under the ESC board. Checked on 2026-10-24 against the provisional 2.4 mm insert; the result does not depend on the insert length, only on the stack |
 | Stack | ISO 4762 M3x20 with an ISO 10511 thin nylon lock nut on top (was a button head M3x22 into the inserts). Uncompressed, the M3x20 tip ends 0.9 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the length stays (founder) |
@@ -59,24 +44,17 @@ and G (STEP, 2026-10-24): cross and bottom plate unchanged.
 | Screw finish | every frame screw steel class 12.9, black. Nylon patch on the arm, centre, camera side plate and standoff screws; none on the stack screws or on screws with TPU under the head |
 | Parts | `18mmx4mm` renamed `Standoff M3 F-F 20 OD5` (bought, 7075); `softmount m2` renamed `Grommet M3`; Part Studio `Insert M3 (provisional)` added (the nuts are settled since, below) |
 
-Handoff package rev2.2 (sent to the suppliers 2026-10-25), settled after the checks above:
+Dimensions in the rev2.2 machining specification
 
 | Item | Value |
 |---|---|
-| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head flush, nut ends 0.48 mm above the underside (M4 values to be confirmed with the supplier on the samples) |
+| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head flush, nut ends 0.48 mm above the underside (nominal M4 dimensions) |
 | Bolt holes Ø3 and Ø4 | +0.10/0 (Ø3.00 to 3.10, Ø4.00 to 4.10), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
 | Cross and arms | press fit, no visible play; production fit agreed on the samples |
 
-Open after rev2.2:
+The rev2.2 assembly includes a bumper instance without a source part. The right camera mount is in the STEP export but was added to the assembly after this version. The drawing labels both camera mounts as left.
 
-| Item | State |
-|---|---|
-| Model | one `Bumper` instance has no source part. `Cam-Mount-R` was placed in the assembly after the version; its STEP is in `releases/rev2.2/` |
-| Counterbore for M3 button heads | Ø5.8 on the drawing, Ø6.0 proposed (an ISO 7380 M3 head is up to 5.7 mm) |
-| Drawing in Onshape | title block reads "OpenDrone Frame 3""; gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
-| Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. The M4-0 values (hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97) are still to be confirmed with the supplier. The Onshape Part Studio `Insert M3 (provisional)` is not yet replaced by the nuts |
-| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`). |
-| Grommet M3 | size and hardness open |
+The [kit specifications](README.md#hardware-bag) give the stack hardware and the [key dimensions](README.md#key-dimensions) give the hole tolerances. The pad in the export predates rev C.
 
 ## rev2
 
@@ -104,7 +82,7 @@ Hardware per set, rev2, from the Onshape assembly. This is the rev2 list; [`bom.
 | Soft-mount grommet | | 8 |
 | Standoff, aluminium, 20 mm, OD 5 (part `18mmx4mm`) | | 4 |
 
-Open in the model, rev2:
+Differences in the rev2 model
 
 | Item | State |
 |---|---|
