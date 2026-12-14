@@ -33,25 +33,24 @@ Incutec prints the TPU parts in black and PCB green.
 |---|---|---|---|
 | rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
 | rev2 | 2026-10-20 | handoff packages rev F and rev G | [`releases/rev2`](releases/rev2) |
-| rev2.2 | 2026-10-24 | machined parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts for the reviewer kits | [`releases/rev2.3`](releases/rev2.3) |
 
-Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) for the reviewer kit prints. The CNC parts are unchanged between the two versions.
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) for the reviewer kit prints. The [print folder](print/rev2.3/) also includes the two VTX mounts from the [3″ version](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32).
 
 See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
 | | |
 |---|---|
-| Design workspace | [OpenDrone-V2, 5"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503) |
+| Editable workspace | [OpenDrone-V2, 5"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
-| Bill of materials | [`bom.csv`](bom.csv): every part and every piece of hardware in a set, counted from the assembly |
+| Bill of materials | [`bom.csv`](bom.csv): assembly counts and kit sizes |
 | Standard | Incutec mechanical repository template |
 
 ## What is in a set
 
-From [`bom.csv`](bom.csv) (rev2.2). Materials are as set in the Onshape
-model and blank where the model sets none (printed parts are marked PLA in the
-model and printed in TPU); the process column is not from the model.
+These tables follow the rev2.2 assembly. For the reviewer builds, use the
+[rev2.3 prints](#printing-the-tpu-parts). The printed parts use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
@@ -106,19 +105,19 @@ middle plate by the carbon supplier, flush with the top face. Check the M4-0 nut
 
 ## Printing the TPU parts
 
-Print the [rev2.3 set](print/rev2.3/) in TPU 95A. The folder includes individual STLs and a plate for the A1 mini. Both frames share the VTX mounts. Use the camera inserts for the 5″ frame.
+The [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf) holds 9 parts for one reviewer kit, including the double VTX mount.
+Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
+The camera and VTX mounts fit both frames.
 
 ## Hardware bag
 
 See the [stack screws and spacers](https://github.com/OpenDrone-hw/OpenFrame-5F/issues/19) and [fastener specifications](https://github.com/OpenDrone-hw/OpenFrame-5F/issues/20) for the differences between the prototype and production kits.
 
-<img src="images/kit.png" width="860" alt="OpenFrame-5F hardware laid out, render: letters are frame and printed parts, numbers the fasteners and spacers" />
-
-The reference build allows two spares of each screw and lock nut
+One bag per frame: every screw and nut kind of the frame plus 2 spares
 (41 screws in 6 kinds). Every screw is black-oxide alloy steel, class 12.9.
-Use an M3×6 without the bumper or an M3×8 with it.
+The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
-| IPN | Item | Nylon patch | Fitted | With spares | Where |
+| IPN | Item | Nylon patch | In the frame | In the bag | Where |
 |---|---|---|---|---|---|
 | `FAS-M4X12-BH-NP` | ISO 7380-1 M4x12 | yes | 4 | 6 | arms |
 | `FAS-M3X12-BH-NP` | ISO 7380-1 M3x12 | yes | 1 | 3 | centre through the cross |
@@ -130,7 +129,7 @@ Use an M3×6 without the bumper or an M3×8 with it.
 | `GRM-M3-SIL50` | silicone grommet M3 |  | 8 | 8 | stack |
 | `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-The motor mounting screws and M5 prop nuts belong to the motor kit.
+Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware.
 
 Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
 
@@ -143,25 +142,26 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Hex socket head cap screw M3x0.50 x 20 | ISO 4762 | M3x20 | 4 |
 | Prevailing torque nut thin M3x0.50 | ISO 10511 | M3 | 4 |
 | m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
-| m4 pressnut | self-clinching nut M4-0, 304 stainless (nominal) | M4 | 4 |
+| m4 pressnut | self-clinching nut M4-0, 304 stainless (values to be confirmed) | M4 | 4 |
 | Grommet M3 |  | M3 | 8 |
 
-## Fastener fit
+## Checks on rev2.2
 
-The STEP export shows shorter stack screws.
+The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
 
 | Check | Result |
 |---|---|
 | Screws into nuts | arm M4x12 and centre M3x12 pass bottom plate 3.0 + arm or cross 6.0 + middle plate 3.0 = 12.0 mm: the tips end at the top face of the middle plate, flush with the M4-0 / M3-0 nut heads (head 0.05 mm proud to 0.20 mm below the top face); the ESC is 2.4 mm above the arm screws (from the 2026-10-24 model) |
 | Side plate screws | 3.0 to 3.5 mm of thread |
-| Stack | Use M3×22 with thin nylon lock nuts on the 30.5 mm pattern. The model shows M3×20. |
-| 20 × 20 mm holes | The rear pair is too close to the arms for the same M3 socket heads. A 20 mm stack needs separate hardware. |
+| Stack | M3x22 with a thin nylon lock nut (the model has M3x20) |
+| 20 × 20 mm holes | The rear holes leave 2.47 mm from the screw axis to the arm. The M3 socket heads for the 30.5 mm pattern do not clear the arms here. |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 | Model | one `Bumper` instance has no source part; `Cam-Mount-R` was placed in the assembly after the version (its STEP is in the release) |
 
 ## Key dimensions
 
-These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows the earlier hole tolerances. The two camera mounts are mirror images. Sheet 2 labels both as left.
+These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths. Sheet 2 labels both camera side plates as left.
+Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 3.51 and 4.5 mm at the top and 5.0 mm at the bottom.
 
 | | |
 |---|---|

@@ -6,7 +6,7 @@ Each export directory includes the source version and SHA-256 checksums in `mani
 |---|---|---|---|---|
 | rev1 | `OpenFrame-5F rev1` | `cf22b54cac77cb39826ba49c` | 2026-07-05 17:21 UTC | the first CNC sample frames, cut from these files |
 | rev2 | `OpenFrame-5F rev2` | `37189c0adbdf9f2badcc886d` | 2026-10-20 | same machined parts in handoff packages rev F and rev G |
-| rev2.2 | [OpenFrame-5F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) (`5in-fixes`) | `c23f686912412e6e5cfb6598` | 2026-10-24 | [machined parts and hardware](releases/rev2.2/) |
+| rev2.2 | [OpenFrame-5F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) (`5in-fixes`) | `c23f686912412e6e5cfb6598` | 2026-10-24 | [machined parts](releases/rev2.2/) |
 | rev2.3 | [OpenFrame-5F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) (`reviewer units 5in`) | Not recorded | 2026-12-12 | [TPU for reviewer kits](releases/rev2.3/) |
 
 ## rev2.3
@@ -26,9 +26,11 @@ CNC aluminium and bought part is unchanged.
 
 ## rev2.2
 
-The release manifest identifies the 24 October export used for the machined parts.
+The [release manifest](releases/rev2.2/manifest.json) identifies the 24 October export used for the machined parts.
 It replaces the earlier export of the middle plate, both camera side plates and
-the drawing. The comparison below is with rev2 (packages rev F and G).
+the drawing. The rev2.2 camera mount was designed for the DJI O4 Pro.
+The fastener checks describe the October model. See the [hardware bag](README.md#hardware-bag) for kit sizes.
+The comparison below is with rev2 (packages rev F and G).
 
 | Change from rev2 | Detail |
 |---|---|
@@ -37,7 +39,7 @@ the drawing. The comparison below is with rev2 (packages rev F and G).
 | Middle plate | Seven M3-0 and four M4-0 insert positions. See the insert dimensions below. |
 | Camera side plates (Standoff-L/R) | M3 tap drill Ø2.6 becomes Ø2.5 (the spec value) |
 | Arm screws | ISO 7380-1 M4x12: bottom plate 3.0 + arm 6.0 + middle plate 3.0 = 12.0 mm, so the tip ends at the top face of the middle plate (flush with the M4-0 nut head), 2.4 mm under the ESC. An M4x14 would end 0.37 mm under the ESC board. Checked on 2026-10-24 against the provisional 2.4 mm insert; the result does not depend on the insert length, only on the stack |
-| Stack | ISO 4762 M3x20 with an ISO 10511 thin nylon lock nut on top (was a button head M3x22 into the inserts). Uncompressed, the M3x20 tip ends 0.9 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the length stays (founder) |
+| Stack | ISO 4762 M3x20 with an ISO 10511 thin nylon lock nut on top (was a button head M3x22 into the inserts). Uncompressed, the M3x20 tip ends 0.9 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the model retained this length |
 | M3x6 for most screws | standoff ends, camera side plates and AirTag mount: 3.0 to 3.5 mm of thread (founder, after building a 5" rev1). The doubled M3x6 + M3x8 in 6 holes are gone |
 | Bumper | the two rear bottom side plate holes take an M3x6 without the bumper and an M3x8 with it; both are modelled and both ship |
 | Imported screws | the `Volumenkörper1` STEP bodies replaced by Onshape standard content |
@@ -54,7 +56,9 @@ Dimensions in the rev2.2 machining specification
 
 The rev2.2 assembly includes a bumper instance without a source part. The right camera mount is in the STEP export but was added to the assembly after this version. The drawing labels both camera mounts as left.
 
-The [kit specifications](README.md#hardware-bag) give the stack hardware and the [key dimensions](README.md#key-dimensions) give the hole tolerances. The pad in the export predates rev C.
+The M4-0 insert dimensions are nominal. Check the Ø7.87 × 1.5 mm head and 0.97 mm shank against the sample before cutting. The drawing shows a Ø5.8 mm counterbore. Ø6.0 mm was a proposal. The M3 grommet dimensions and hardness were unspecified.
+
+The [key dimensions](README.md#key-dimensions) give the hole tolerances. The pad in the export predates rev C.
 
 ## rev2
 
