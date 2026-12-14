@@ -58,7 +58,7 @@ flowchart TB
   SET["OpenFrame-5F set"] --> CF["CNC carbon"]
   SET --> AL["CNC aluminium side plates"]
   SET --> TPU["TPU parts"]
-  SET --> KIT["Hardware bag"]
+  SET --> KIT["Hardware"]
   SET --> PAD["Anti-slip pad"]
 ```
 
@@ -106,19 +106,19 @@ middle plate by the carbon supplier, flush with the top face. Check the M4-0 nut
 
 ## Printing the TPU parts
 
-STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A. The VTX mounts are the 3-inch rev2.3 parts: the VTX and camera mounts fit both frames.
+Print the [rev2.3 set](print/rev2.3/) in TPU 95A. The folder includes individual STLs and a plate for the A1 mini. Both frames share the VTX mounts. Use the camera inserts for the 5″ frame.
 
 ## Hardware bag
 
 See the [stack screws and spacers](https://github.com/OpenDrone-hw/OpenFrame-5F/issues/19) and [fastener specifications](https://github.com/OpenDrone-hw/OpenFrame-5F/issues/20) for the differences between the prototype and production kits.
 
-<img src="images/kit.png" width="860" alt="OpenFrame-5F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
+<img src="images/kit.png" width="860" alt="OpenFrame-5F hardware laid out, render: letters are frame and printed parts, numbers the fasteners and spacers" />
 
-The kit list includes two spares of each screw and lock nut
+The reference build allows two spares of each screw and lock nut
 (41 screws in 6 kinds). Every screw is black-oxide alloy steel, class 12.9.
 Use an M3×6 without the bumper or an M3×8 with it.
 
-| IPN | Item | Nylon patch | In the frame | In the bag | Where |
+| IPN | Item | Nylon patch | Fitted | With spares | Where |
 |---|---|---|---|---|---|
 | `FAS-M4X12-BH-NP` | ISO 7380-1 M4x12 | yes | 4 | 6 | arms |
 | `FAS-M3X12-BH-NP` | ISO 7380-1 M3x12 | yes | 1 | 3 | centre through the cross |
@@ -148,13 +148,14 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 
 ## Fastener fit
 
-The STEP export and kit list differ at the stack screws.
+The STEP export shows shorter stack screws.
 
 | Check | Result |
 |---|---|
 | Screws into nuts | arm M4x12 and centre M3x12 pass bottom plate 3.0 + arm or cross 6.0 + middle plate 3.0 = 12.0 mm: the tips end at the top face of the middle plate, flush with the M4-0 / M3-0 nut heads (head 0.05 mm proud to 0.20 mm below the top face); the ESC is 2.4 mm above the arm screws (from the 2026-10-24 model) |
 | Side plate screws | 3.0 to 3.5 mm of thread |
-| Stack | M3x22 with a thin nylon lock nut (the model has M3x20) |
+| Stack | Use M3×22 with thin nylon lock nuts on the 30.5 mm pattern. The model shows M3×20. |
+| 20 × 20 mm holes | The rear pair is too close to the arms for the same M3 socket heads. A 20 mm stack needs separate hardware. |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 | Model | one `Bumper` instance has no source part; `Cam-Mount-R` was placed in the assembly after the version (its STEP is in the release) |
 
