@@ -143,10 +143,9 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 2 | 4 | bumper option |
 | `FAS-M3X22-SHCS` | ISO 4762 M3x22 | no | 4 | 6 | stack |
 | `FAS-NUT-M3-NYL` | ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
-| `GRM-M3-SIL50` | silicone grommet M3 |  | 8 | 8 | stack |
 | `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware.
+Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware. The stack grommets ship with the boards, not in this bag.
 
 Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
 
@@ -161,6 +160,8 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
 | m4 pressnut | self-clinching nut M4-0, 304 stainless (values to be confirmed) | M4 | 4 |
 | Grommet M3 |  | M3 | 8 |
+
+The kit differs from the model in two places: M3x22 on the stack (the model has M3x20) and no grommets (they ship with the boards).
 
 ## Checks on rev2.2
 

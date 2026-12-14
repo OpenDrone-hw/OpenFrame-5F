@@ -19,6 +19,17 @@ flowchart LR
 
 rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
 
+## rev2.2 kit hardware, 2026-12-14
+
+The production hardware kit changes from the rev2.2 list below; the Onshape
+model and `releases/rev2.2/` are unchanged and still show M3x20.
+[`bom.csv`](bom.csv) and the README give the kit sizes.
+
+| Change from rev2.2 | Detail |
+|---|---|
+| Stack | ISO 4762 M3x22 with the thin nylon lock nut (was M3x20), founder 2026-12-12: the FC and ESC sat too close at the USB port. Stan decided on 2026-12-14 to keep M3x22 although 22 mm is a non-standard length |
+| Grommets | not in the frame hardware bag: they ship with the boards |
+
 ## rev2.3
 
 The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
