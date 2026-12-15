@@ -7,11 +7,11 @@ Each export directory includes the source version and SHA-256 checksums in `mani
 | rev1 | `OpenFrame-5F rev1` | `cf22b54cac77cb39826ba49c` | 2026-07-05 17:21 UTC | the first CNC sample frames, cut from these files |
 | rev2 | `OpenFrame-5F rev2` | `37189c0adbdf9f2badcc886d` | 2026-10-20 | same machined parts in handoff packages rev F and rev G |
 | rev2.2 | [OpenFrame-5F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) (`5in-fixes`) | `c23f686912412e6e5cfb6598` | 2026-10-24 | [machined parts](releases/rev2.2/) |
-| rev2.3 | [OpenFrame-5F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) (`reviewer units 5in`) | Not recorded | 2026-12-12 | [TPU for reviewer kits](releases/rev2.3/) |
+| rev2.3 | [OpenFrame-5F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) (`reviewer units 5in`) | Not recorded | 2026-12-12 | [TPU parts](releases/rev2.3/) |
 
 ## rev2.3
 
-The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
+TPU parts from Onshape
 version `OpenFrame-5F rev2.3` of the branch `reviewer units 5in`, exported through the
 browser. Geometry compared with rev2.2 (STEP, 2026-12-12): every CNC carbon,
 CNC aluminium and bought part is unchanged.
