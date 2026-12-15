@@ -101,7 +101,7 @@ Use a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M ad
 | VTX-Mount | air unit mount | 1 |  |
 
 Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M4-0) are pressed into the
-middle plate by the carbon supplier, flush with the top face. Check the M4-0 nut against the seat dimensions before machining.
+middle plate by the carbon supplier, flush with the top face. The M4-0 hole (Ø5.4) and seat (Ø8.1 x 1.55) are confirmed with the supplier on the samples before production.
 
 ## Printing the TPU parts
 
@@ -139,7 +139,7 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Hex socket head cap screw M3x0.50 x 20 | ISO 4762 | M3x20 | 4 |
 | Prevailing torque nut thin M3x0.50 | ISO 10511 | M3 | 4 |
 | m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
-| m4 pressnut | self-clinching nut M4-0, 304 stainless (values to be confirmed) | M4 | 4 |
+| m4 pressnut | self-clinching nut M4-0, 304 stainless | M4 | 4 |
 | Grommet M3 |  | M3 | 8 |
 
 The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
@@ -167,7 +167,7 @@ Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2
 | M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule. The Onshape drawing says H8 (4.000-4.010) |
 | Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (nominal) |
 | Side plate tap drill | Ø2.5 (M3) |
-| Bolt-head counterbore | Ø5.8 (M3 ISO 7380) |
+| Stack screw head slots, bottom plate | four 5.8 mm wide through-slots, each joining a 30.5 x 30.5 and a 20 x 20 stack hole |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
