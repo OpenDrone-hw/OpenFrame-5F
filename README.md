@@ -131,16 +131,15 @@ STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model,
 <img src="images/kit.png" width="860" alt="OpenFrame-5F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
 
 One bag per frame: every screw and nut kind of the frame plus 2 spares
-(41 screws in 6 kinds). Every screw is black-oxide alloy steel, class 12.9.
+(39 screws in 5 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 | IPN | Item | Nylon patch | In the frame | In the bag | Where |
 |---|---|---|---|---|---|
 | `FAS-M4X12-BH-NP` | ISO 7380-1 M4x12 | yes | 4 | 6 | arms |
 | `FAS-M3X12-BH-NP` | ISO 7380-1 M3x12 | yes | 1 | 3 | centre through the cross |
-| `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 16 | 18 | camera side plates, standoff ends |
-| `FAS-M3X6-BH` | ISO 7380-1 M3x6 | no | 2 | 4 | AirTag/antenna mount |
-| `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 2 | 4 | bumper option |
+| `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 18 | 20 | camera side plates, standoff ends, AirTag/antenna mount |
+| `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 2 | 4 | bumper option |
 | `FAS-M3X22-SHCS` | ISO 4762 M3x22 | no | 4 | 6 | stack |
 | `FAS-NUT-M3-NYL` | ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
 | `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
@@ -161,7 +160,7 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | m4 pressnut | self-clinching nut M4-0, 304 stainless (values to be confirmed) | M4 | 4 |
 | Grommet M3 |  | M3 | 8 |
 
-The kit differs from the model in two places: M3x22 on the stack (the model has M3x20) and no grommets (they ship with the boards).
+The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
 
 ## Checks on rev2.2
 

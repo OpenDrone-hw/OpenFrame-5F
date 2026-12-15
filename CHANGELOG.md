@@ -19,7 +19,7 @@ flowchart LR
 
 rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
 
-## rev2.2 kit hardware, 2026-12-14
+## rev2.2 kit hardware, 2026-12-15
 
 The production hardware kit changes from the rev2.2 list below; the Onshape
 model and `releases/rev2.2/` are unchanged and still show M3x20.
@@ -29,6 +29,7 @@ model and `releases/rev2.2/` are unchanged and still show M3x20.
 |---|---|
 | Stack | ISO 4762 M3x22 with the thin nylon lock nut (was M3x20), founder 2026-12-12: the FC and ESC sat too close at the USB port. Stan decided on 2026-12-14 to keep M3x22 although 22 mm is a non-standard length |
 | Grommets | not in the frame hardware bag: they ship with the boards |
+| Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws (Stan, 2026-12-15). Screws with TPU under the head are patched: the 2 antenna mount M3x6 and the bumper M3x8 gain a patch, so the bag has one M3x6 kind (18 + 2 spares) and 39 screws in 5 kinds (was 41 in 6) |
 
 ## rev2.3
 
@@ -87,7 +88,6 @@ Open after rev2.2:
 | Drawing in Onshape | title block reads "OpenDrone Frame 3""; gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
 | Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. The M4-0 values (hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97) are still to be confirmed with the supplier. The Onshape Part Studio `Insert M3 (provisional)` is not yet replaced by the nuts |
 | Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`). |
-| Grommet M3 | size and hardness open |
 
 ## rev2
 
