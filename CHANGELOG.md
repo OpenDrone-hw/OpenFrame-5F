@@ -9,6 +9,20 @@ Each export directory includes the source version and SHA-256 checksums in `mani
 | rev2.2 | [OpenFrame-5F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) (`5in-fixes`) | `c23f686912412e6e5cfb6598` | 2026-10-24 | [machined parts](releases/rev2.2/) |
 | rev2.3 | [OpenFrame-5F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) (`reviewer units 5in`) | Not recorded | 2026-12-12 | [TPU parts](releases/rev2.3/) |
 
+rev1 is the sample revision. rev2.x are the production revisions: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
+
+## rev2.2 kit hardware, 2026-12-15
+
+The production hardware kit changes from the rev2.2 list below. The Onshape
+model and the previous `bom.csv` have M3x20; `bom.csv` keeps the Onshape part
+names and gives the kit sizes, as does the README.
+
+| Change from rev2.2 | Detail |
+|---|---|
+| Stack | ISO 4762 M3x22 with the thin nylon lock nut (was M3x20), founder 2026-12-12: the FC and ESC sat too close at the USB port. Stan decided on 2026-12-14 to keep M3x22 although 22 mm is a non-standard length |
+| Grommets | not in the frame hardware bag: they ship with the boards |
+| Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws (Stan, 2026-12-15). Screws with TPU under the head are patched: the 2 antenna mount M3x6 and the bumper M3x8 gain a patch, so the bag has one M3x6 kind (18 + 2 spares) and 39 screws in 5 kinds (was 41 in 6) |
+
 ## rev2.3
 
 TPU parts from Onshape
@@ -54,11 +68,15 @@ Dimensions in the rev2.2 machining specification
 | Bolt holes Ø3 and Ø4 | +0.10/0 (Ø3.00 to 3.10, Ø4.00 to 4.10), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
 | Cross and arms | press fit, no visible play; production fit agreed on the samples |
 
-The rev2.2 assembly includes a bumper instance without a source part. The right camera mount is in the STEP export but was added to the assembly after this version. The drawing labels both camera mounts as left.
+Open after rev2.2:
 
-The M4-0 insert dimensions are nominal. Check the Ø7.87 × 1.5 mm head and 0.97 mm shank against the sample before cutting. The drawing shows a Ø5.8 mm counterbore. Ø6.0 mm was a proposal. The M3 grommet dimensions and hardness were unspecified.
-
-The [key dimensions](README.md#key-dimensions) give the hole tolerances. The pad in the export predates rev C.
+| Item | State |
+|---|---|
+| Model | one `Bumper` instance has no source part. `Cam-Mount-R` was placed in the assembly after the version; its STEP is in `releases/rev2.2/` |
+| Counterbore for M3 button heads | Ø5.8 on the drawing, Ø6.0 proposed (an ISO 7380 M3 head is up to 5.7 mm) |
+| Drawing in Onshape | title block reads "OpenDrone Frame 3""; gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
+| Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. M4-0 values from the handoff package rev2.2: hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97. The Onshape Part Studio `Insert M3 (provisional)` stands in for the nuts |
+| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`). |
 
 ## rev2
 
