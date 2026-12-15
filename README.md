@@ -1,9 +1,6 @@
 # OpenFrame-5F
 
-The 5" OpenFrame: a CNC carbon fibre freestyle FPV frame in the
-incutec OpenDrone line. The 3" and 5" frames are separate repositories:
-[OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) and
-[OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F).
+OpenDrone's 5" carbon fibre frame for freestyle flying. [See the 3" frame](https://github.com/OpenDrone-hw/OpenFrame-3F).
 
 | Assembled | Exploded |
 |:---:|:---:|
@@ -11,10 +8,10 @@ incutec OpenDrone line. The 3" and 5" frames are separate repositories:
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-5F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
-The CNC carbon parts, the CNC aluminium camera side plates and the bought
-hardware are final in rev2.2. The printed TPU parts are
-printed by Incutec in black and PCB green. The aluminium camera side plates
-are anodised Pantone 7549 C (gold).
+[CNC parts](releases/rev2.2/step/), [TPU prints](print/rev2.3/), [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf)
+
+The aluminium camera side plates are anodised gold (Pantone 7549 C).
+Incutec prints the TPU parts in black and PCB green.
 
 ## At a glance
 
@@ -24,54 +21,43 @@ are anodised Pantone 7549 C (gold).
 | Props | 5" |
 | Top / middle / bottom plate | 2.5 / 3.0 / 3.0 mm carbon |
 | Arms, cross | 6 mm carbon |
+| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces (rev2.2 machining specification) |
 | Camera side plates | 7 mm CNC aluminium |
-| Stack mount | 30.5 x 30.5 M3 (self-clinching nuts) |
-| Motor mount | 16 x 16, M3 |
+| Stack mount | 30.5 x 30.5 M3 (self-clinching nuts), 20 x 20 (Ø3.1 through; the rear holes are 2.47 mm from the arm, less than the head radius of an M3 socket head screw) |
+| Motor mount | Four M3 holes on a 16 mm bolt circle (11.3 mm between adjacent holes) |
 | Standoffs | 20 mm, M3 female-female, OD 5 |
 | Weight | 170 g measured: carbon, aluminium and hardware, without the TPU parts |
 
 ## Revisions
 
-```mermaid
-flowchart LR
-  R0["rev1<br/>2026-07-05<br/>first CNC samples, the only produced revision"] --> R1
-  R1["rev2<br/>2026-10-20<br/>handoff packages rev F and rev G"] --> R2
-  R2["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware"] --> R3
-  R3["rev2.3<br/>2026-12-12<br/>TPU parts as printed for the reviewer kits"]
-```
-
 | Rev | Date | Used for | Files |
 |---|---|---|---|
-| rev1 | 2026-07-05 | first CNC samples, the only produced revision | [`releases/rev1`](releases/rev1) |
+| rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
 | rev2 | 2026-10-20 | handoff packages rev F and rev G | [`releases/rev2`](releases/rev2) |
-| rev2.2 | 2026-10-24 | final CNC parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
-| rev2.3 | 2026-12-12 | TPU parts as printed for the reviewer kits; CNC and bought parts unchanged | [`releases/rev2.3`](releases/rev2.3) |
+| rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.3 | 2026-12-12 | TPU parts with the rev2.2 machined geometry | [`releases/rev2.3`](releases/rev2.3) |
 
-Every revision is a named version in the Onshape document OpenDrone-V2, exported
-once to `releases/<rev>/` (STEP per part, drawing PDF, `manifest.json` with
-SHA-256 per file) and never edited. rev2.2 is the Onshape version
-`fixed and standardised` of the branch `5in-fixes`. Changes per revision:
-[`CHANGELOG.md`](CHANGELOG.md).
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) for TPU parts. The [print folder](print/rev2.3/) also includes the two VTX mounts from the [3" version](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32).
+
+See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
 | | |
 |---|---|
-| Source | [Onshape document OpenDrone-V2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503) |
+| Editable workspace | [OpenDrone-V2, 5"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
-| Bill of materials | [`bom.csv`](bom.csv): every part and every piece of hardware in a set, counted from the assembly |
+| Bill of materials | [`bom.csv`](bom.csv): assembly counts and kit sizes |
 | Standard | Incutec mechanical repository template |
 
 ## What is in a set
 
-From [`bom.csv`](bom.csv) (rev2.2). Materials are as set in the Onshape
-model and blank where the model sets none (printed parts are marked PLA in the
-model and printed in TPU); the process column is not from the model.
+These tables follow the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
   SET["OpenFrame-5F set"] --> CF["CNC carbon"]
   SET --> AL["CNC aluminium side plates"]
   SET --> TPU["TPU parts"]
-  SET --> KIT["Hardware bag"]
+  SET --> KIT["Hardware"]
   SET --> PAD["Anti-slip pad"]
 ```
 
@@ -98,13 +84,9 @@ flowchart TB
 |---|---|---|---|
 | Standoff M3 F-F 20 OD5 | standoff | 4 |  |
 
-**Moulded**
+**Anti-slip pad**
 
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| anti-slip pad | pad | 1 |  |
-
-The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`).
+Use a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 93.1 x 15.5 x 1.5 mm.
 
 **3D printed TPU**
 
@@ -119,12 +101,14 @@ The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the
 | VTX-Mount | air unit mount | 1 |  |
 
 Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M4-0) are pressed into the
-middle plate by the carbon supplier, flush with the top face. The M4-0 values
-are still to be confirmed with the supplier.
+middle plate by the carbon supplier, flush with the top face. The M4-0 hole (Ø5.4) and seat (Ø8.1 x 1.55) are confirmed with the supplier on the samples before production.
 
 ## Printing the TPU parts
 
-STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A. The VTX mounts are the 3-inch rev2.3 parts: the VTX and camera mounts fit both frames.
+The [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf) holds 9 parts for one frame, including the double VTX mount.
+Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
+Both sizes share the VTX files, and the VTX and camera mounts fit both frames.
+If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
 
@@ -155,16 +139,14 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Hex socket head cap screw M3x0.50 x 20 | ISO 4762 | M3x20 | 4 |
 | Prevailing torque nut thin M3x0.50 | ISO 10511 | M3 | 4 |
 | m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
-| m4 pressnut | self-clinching nut M4-0, 304 stainless (values to be confirmed) | M4 | 4 |
+| m4 pressnut | self-clinching nut M4-0, 304 stainless | M4 | 4 |
 | Grommet M3 |  | M3 | 8 |
 
 The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
 
 ## Checks on rev2.2
 
-Run on the STEP export of rev2.2 on 2026-10-24: thread engagement and clearance
-for every screw, and a geometry comparison of every CNC part with the previous
-revision (see [`CHANGELOG.md`](CHANGELOG.md)).
+The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
 
 | Check | Result |
 |---|---|
@@ -176,15 +158,16 @@ revision (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 ## Key dimensions
 
-From the drawing in Onshape and the rev2.2 frame parts specification (handoff package rev2.2, sent to the suppliers 2026-10-25). Where they differ, the specification governs.
+These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths. Sheet 2 labels both camera side plates as left.
+Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 3.51 and 4.5 mm at the top and 5.0 mm at the bottom.
 
 | | |
 |---|---|
 | M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The Onshape drawing says H8 (3.000-3.010) |
 | M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule. The Onshape drawing says H8 (4.000-4.010) |
-| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (M4 values to be confirmed with the supplier) |
+| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (nominal) |
 | Side plate tap drill | Ø2.5 (M3) |
-| Bolt-head counterbore | Ø5.8 (M3 ISO 7380; Ø6.0 proposed) |
+| Stack screw head slots, bottom plate | four 5.8 mm wide through-slots between the 30.5 x 30.5 and 20 x 20 stack positions; the slots ending at y = -28.5 and -23.25 sit 0.5 mm off the stack hole centres (-28.0, -22.75) |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
