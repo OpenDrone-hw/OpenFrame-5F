@@ -50,7 +50,7 @@ The comparison below is with rev2 (packages rev F and G).
 |---|---|
 | Top plate | holes added for future GPS mounts (GPS cut-out 14.4 x 7.0 mm in the rev2.2 specification) |
 | Arm | motor centre bore Ø6.0 becomes Ø7.0 (founder) |
-| Middle plate | Seven M3-0 and four M4-0 insert positions. See the insert dimensions below. |
+| Middle plate | the one Ø4.6 M3 insert hole becomes Ø4.5 like the other six. Superseded by the nut holes of the handoff package rev2.2 (below) |
 | Camera side plates (Standoff-L/R) | M3 tap drill Ø2.6 becomes Ø2.5 (the spec value) |
 | Arm screws | ISO 7380-1 M4x12: bottom plate 3.0 + arm 6.0 + middle plate 3.0 = 12.0 mm, so the tip ends at the top face of the middle plate (flush with the M4-0 nut head), 2.4 mm under the ESC. An M4x14 would end 0.37 mm under the ESC board. Checked on 2026-10-24 against the provisional 2.4 mm insert; the result does not depend on the insert length, only on the stack |
 | Stack | ISO 4762 M3x20 with an ISO 10511 thin nylon lock nut on top (was a button head M3x22 into the inserts). Uncompressed, the M3x20 tip ends 0.9 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the model retained this length |
@@ -64,7 +64,7 @@ Dimensions in the rev2.2 machining specification
 
 | Item | Value |
 |---|---|
-| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head flush, nut ends 0.48 mm above the underside (nominal M4 dimensions) |
+| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head flush, nut ends 0.48 mm above the underside (M4 values to be confirmed with the supplier on the samples) |
 | Bolt holes Ø3 and Ø4 | +0.10/0 (Ø3.00 to 3.10, Ø4.00 to 4.10), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
 | Cross and arms | press fit, no visible play; production fit agreed on the samples |
 

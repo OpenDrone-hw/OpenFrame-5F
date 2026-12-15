@@ -23,7 +23,7 @@ Incutec prints the TPU parts in black and PCB green.
 | Arms, cross | 6 mm carbon |
 | Carbon | T700 / epoxy, 3K twill outer layers, matte both faces (rev2.2 machining specification) |
 | Camera side plates | 7 mm CNC aluminium |
-| Stack mount | 30.5 x 30.5 M3 (self-clinching nuts), 20 x 20 (Ø3.1 through) |
+| Stack mount | 30.5 x 30.5 M3 (self-clinching nuts), 20 x 20 (Ø3.1 through; the rear holes are 2.47 mm from the arm, less than the head radius of an M3 socket head screw) |
 | Motor mount | Four M3 holes on a 16 mm bolt circle (11.3 mm between adjacent holes) |
 | Standoffs | 20 mm, M3 female-female, OD 5 |
 | Weight | 170 g measured: carbon, aluminium and hardware, without the TPU parts |
@@ -107,7 +107,7 @@ middle plate by the carbon supplier, flush with the top face. Check the M4-0 nut
 
 The [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf) holds 9 parts for one frame, including the double VTX mount.
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
-Both sizes share the VTX files. Use the camera mounts for your frame size.
+Both sizes share the VTX files, and the VTX and camera mounts fit both frames.
 If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
