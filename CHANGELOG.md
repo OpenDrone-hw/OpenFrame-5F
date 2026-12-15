@@ -17,13 +17,13 @@ flowchart LR
 | rev2.2 | `fixed and standardised` (branch `5in-fixes`) | `87dee3a021abd49e11b659d6` | 2026-10-24 10:54 UTC | final CNC carbon, CNC aluminium and bought hardware. [`releases/rev2.2/`](releases/rev2.2) |
 | rev2.3 | `OpenFrame-5F rev2.3` (branch `reviewer units 5in`) | not recorded (browser export) | 2026-12-12 | TPU parts as printed for the reviewer kits. [`releases/rev2.3/`](releases/rev2.3) |
 
-rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
+rev1 is the sample revision. rev2.x are the production revisions: rev2 (handoff packages rev F and G) and rev2.2, the final CNC parts and hardware. There is no 5" rev2.1: the numbers follow the 3", so a frame set has one revision.
 
 ## rev2.2 kit hardware, 2026-12-15
 
-The production hardware kit changes from the rev2.2 list below; the Onshape
-model and `releases/rev2.2/` are unchanged and still show M3x20.
-[`bom.csv`](bom.csv) and the README give the kit sizes.
+The production hardware kit changes from the rev2.2 list below. The Onshape
+model and the previous `bom.csv` have M3x20; `bom.csv` keeps the Onshape part
+names and gives the kit sizes, as does the README.
 
 | Change from rev2.2 | Detail |
 |---|---|
@@ -86,7 +86,7 @@ Open after rev2.2:
 | Model | one `Bumper` instance has no source part. `Cam-Mount-R` was placed in the assembly after the version; its STEP is in `releases/rev2.2/` |
 | Counterbore for M3 button heads | Ø5.8 on the drawing, Ø6.0 proposed (an ISO 7380 M3 head is up to 5.7 mm) |
 | Drawing in Onshape | title block reads "OpenDrone Frame 3""; gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
-| Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. The M4-0 values (hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97) are still to be confirmed with the supplier. The Onshape Part Studio `Insert M3 (provisional)` is not yet replaced by the nuts |
+| Insert | settled: M3-0 and M4-0 self-clinching nuts, 304 stainless. M4-0 values from the handoff package rev2.2: hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5, shank 0.97. The Onshape Part Studio `Insert M3 (provisional)` stands in for the nuts |
 | Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 93.1 x 1.5 mm (rev A, Onshape part `RLED`). |
 
 ## rev2
