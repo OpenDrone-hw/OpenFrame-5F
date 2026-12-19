@@ -101,7 +101,7 @@ Use a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M ad
 | VTX-Mount | air unit mount | 1 |  |
 
 Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M4-0) are pressed into the
-middle plate by the carbon supplier, flush with the top face. The M4-0 hole (Ø5.4) and seat (Ø8.1 x 1.55) are confirmed with the supplier on the samples before production.
+middle plate by the carbon supplier, flush with the top face.
 
 ## Printing the TPU parts
 
@@ -144,18 +144,6 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 
 The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
 
-## Checks on rev2.2
-
-The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
-
-| Check | Result |
-|---|---|
-| Screws into nuts | arm M4x12 and centre M3x12 pass bottom plate 3.0 + arm or cross 6.0 + middle plate 3.0 = 12.0 mm: the tips end at the top face of the middle plate, flush with the M4-0 / M3-0 nut heads (head 0.05 mm proud to 0.20 mm below the top face); the ESC is 2.4 mm above the arm screws (from the 2026-10-24 model) |
-| Side plate screws | 3.0 to 3.5 mm of thread |
-| Stack | M3x22 with a thin nylon lock nut (the model has M3x20) |
-| Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
-| Model | one `Bumper` instance has no source part; `Cam-Mount-R` was placed in the assembly after the version (its STEP is in the release) |
-
 ## Key dimensions
 
 These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths. Sheet 2 labels both camera side plates as left.
@@ -171,8 +159,7 @@ Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
-the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm)
-and the production fit is agreed on the samples (spec 4.2). The Onshape drawing
+the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm). The Onshape drawing
 gives 0.000-0.100 mm.
 
 ## Licence
