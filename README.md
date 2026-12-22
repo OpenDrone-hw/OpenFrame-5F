@@ -11,7 +11,6 @@ OpenFrame 5F is OpenDrone's 5" carbon fibre frame for freestyle flying. [See the
 [CNC parts](releases/rev2.2/step/), [TPU prints](print/rev2.3/), [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf)
 
 The aluminium camera side plates are anodised gold (Pantone 7549 C).
-Incutec prints the TPU parts in black and PCB green.
 
 ## At a glance
 
@@ -58,7 +57,7 @@ flowchart TB
   SET --> AL["CNC aluminium side plates"]
   SET --> TPU["TPU parts"]
   SET --> KIT["Hardware"]
-  SET --> PAD["Anti-slip pad"]
+  SET --> PAD["2 anti-slip pads"]
 ```
 
 **CNC carbon**
@@ -84,9 +83,9 @@ flowchart TB
 |---|---|---|---|
 | Standoff M3 F-F 20 OD5 | standoff | 4 |  |
 
-**Anti-slip pad**
+**Anti-slip pads**
 
-Use a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 93.1 x 15.5 x 1.5 mm.
+Two per frame, each a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 93.1 x 15.5 x 1.5 mm.
 
 **3D printed TPU**
 
@@ -107,7 +106,7 @@ middle plate by the carbon supplier, flush with the top face.
 
 The [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf) holds 9 parts for one frame, including the double VTX mount.
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
-Both sizes share the VTX files, and the VTX and camera mounts fit both frames.
+Both sizes share the VTX files. Use the camera mounts for your frame size.
 If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
@@ -128,20 +127,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware. The stack grommets ship with the boards, not in this bag.
 
-Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
-
-| Item | Standard | Size | Qty |
-|---|---|---|---|
-| Socket button head screw M4x0.7 x 12 | ISO 7380-1 | M4x12 | 4 |
-| Socket button head screw M3x0.5 x 12 | ISO 7380-1 | M3x12 | 1 |
-| Socket button head screw M3x0.5 x 6 | ISO 7380-1 | M3x6 | 18 |
-| Socket button head screw M3x0.5 x 8 | ISO 7380-1 | M3x8 | 18 |
-| Hex socket head cap screw M3x0.50 x 20 | ISO 4762 | M3x20 | 4 |
-| Prevailing torque nut thin M3x0.50 | ISO 10511 | M3 | 4 |
-| m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
-| m4 pressnut | self-clinching nut M4-0, 304 stainless | M4 | 4 |
-| Grommet M3 |  | M3 | 8 |
-
+[`bom.csv`](bom.csv) counts the hardware in the Onshape assembly.
 The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
 
 ## Key dimensions
