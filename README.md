@@ -158,7 +158,7 @@ Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2
 | Stack screw head slots, bottom plate | four 5.8 mm wide through-slots between the 30.5 x 30.5 and 20 x 20 stack positions; the slots ending at y = -28.5 and -23.25 sit 0.5 mm off the stack hole centres (-28.0, -22.75) |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
-drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
+drawing says otherwise. The cross-to-arm fit is a snug sliding fit with no visible play:
 the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm). The Onshape drawing
 gives 0.000-0.100 mm.
 
