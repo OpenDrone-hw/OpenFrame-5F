@@ -112,7 +112,7 @@ If you have the earlier rev1 carbon plates, check the mounting points before pri
 ## Hardware bag
 
 One bag per frame: every screw and nut kind of the frame plus 2 spares
-(49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
+(51 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 | IPN | Item | Nylon patch | In the frame | In the bag | Where |
@@ -122,7 +122,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 18 | 20 | camera side plates, standoff ends, AirTag/antenna mount |
 | `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 2 | 4 | bumper option |
 | `FAS-M3X22-SHCS` | ISO 4762 M3x22 | no | 4 | 6 | stack |
-| `FAS-M2X10-BH` | M2x10 button head | no | 2 | 4 | camera pivots |
+| `FAS-M2X10-BH` | M2x10 button head | no | 4 | 6 | camera, 2 per side |
 | `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
 | `FAS-NUT-M3-NYL` | ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
 | `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
@@ -130,7 +130,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware. The stack grommets ship with the boards, not in this bag.
 
 [`bom.csv`](bom.csv) counts the hardware in the Onshape assembly, plus the M2 screws, which are not in the model.
-The kit differs from the model: M3x22 on the stack (the model has M3x20), 2 M2x10 for the camera and 4 M2x5 for the air unit (not in the model), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
+The kit differs from the model: M3x22 on the stack (the model has M3x20), 4 M2x10 for the camera and 4 M2x5 for the air unit (not in the model), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
 
 ## Key dimensions
 
