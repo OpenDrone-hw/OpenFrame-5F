@@ -1,6 +1,6 @@
 # OpenFrame-5F
 
-OpenDrone's 5" carbon fibre frame for freestyle flying. [See the 3" frame](https://github.com/OpenDrone-hw/OpenFrame-3F).
+OpenFrame 5F is OpenDrone's 5" carbon fibre frame for freestyle flying. [See the OpenFrame 3F](https://github.com/OpenDrone-hw/OpenFrame-3F).
 
 | Assembled | Exploded |
 |:---:|:---:|
@@ -37,7 +37,7 @@ Incutec prints the TPU parts in black and PCB green.
 | rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts with the rev2.2 machined geometry | [`releases/rev2.3`](releases/rev2.3) |
 
-Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) for TPU parts. The [print folder](print/rev2.3/) also includes the two VTX mounts from the [3" version](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32).
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/33165a4daaf0e16179ef0d00/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/40d43d872664ec8f0583cf28/e/706f33d195388d882b65aa32) for TPU parts. The [print folder](print/rev2.3/) also includes the two VTX mounts from the [OpenFrame 3F](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32).
 
 See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
