@@ -60,7 +60,7 @@ The comparison below is with rev2 (packages rev F and G).
 | Screw finish | every frame screw steel class 12.9, black. Nylon patch on the arm, centre, camera side plate and standoff screws; none on the stack screws or on screws with TPU under the head |
 | Parts | `18mmx4mm` renamed `Standoff M3 F-F 20 OD5` (bought, 7075); `softmount m2` renamed `Grommet M3`; Part Studio `Insert M3 (provisional)` added (the nuts are settled since, below) |
 
-Dimensions in the rev2.2 machining specification
+Dimensions of the rev2.2 machined parts
 
 | Item | Value |
 |---|---|

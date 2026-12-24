@@ -20,7 +20,7 @@ The aluminium camera side plates are anodised gold (Pantone 7549 C).
 | Props | 5" |
 | Top / middle / bottom plate | 2.5 / 3.0 / 3.0 mm carbon |
 | Arms, cross | 6 mm carbon |
-| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces (rev2.2 machining specification) |
+| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces |
 | Camera side plates | 7 mm CNC aluminium |
 | Stack mount | 30.5 x 30.5 M3 (self-clinching nuts), 20 x 20 (Ø3.1 through; the rear holes are 2.47 mm from the arm, less than the head radius of an M3 socket head screw) |
 | Motor mount | Four M3 holes on a 16 mm bolt circle (11.3 mm between adjacent holes) |
@@ -137,16 +137,20 @@ The kit differs from the model: M3x22 on the stack (the model has M3x20), 4 M2x1
 
 ## Key dimensions
 
-These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths. Sheet 2 labels both camera side plates as left.
+Make the parts from the [STEP files](releases/rev2.2/step/) and this table. Where the [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) differs, ignore the drawing: it shows earlier hole tolerances and camera plate drill depths, and sheet 2 labels both camera side plates as left.
 Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 3.51 and 4.5 mm at the top and 5.0 mm at the bottom.
 
 | | |
 |---|---|
-| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The Onshape drawing says H8 (3.000-3.010) |
-| M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule. The Onshape drawing says H8 (4.000-4.010) |
-| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (nominal) |
-| Side plate tap drill | Ø2.5 (M3) |
+| Carbon thickness | 2.5 and 3.0 mm: ±0.10 mm, 6 mm: ±0.15 mm. Cut the arms and the cross of one frame from the same sheet, at most 0.05 mm apart |
+| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The STEP has the lower limit: aim for Ø3.05. The Onshape drawing says H8 (3.000-3.010) |
+| M4 bolt holes, bottom plate and arms | Ø4.00 to 4.10 (+0.10/0), same rule: aim for Ø4.05. The Onshape drawing says H8 (4.000-4.010) |
+| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M4-0: Ø5.4, seat Ø8.1 x 1.55, head flush (nominal). Pressed in from the top face. No nut turns at 1.2 Nm (M3) or 2.25 Nm (M4) |
 | Stack screw head slots, bottom plate | four 5.8 mm wide through-slots between the 30.5 x 30.5 and 20 x 20 stack positions; the slots ending at y = -28.5 and -23.25 sit 0.5 mm off the stack hole centres (-28.0, -22.75) |
+| Hole positions | bolt holes ±0.05 mm to each other within a part, ±0.10 mm to the outline |
+| Other holes and slots | +0.10/0 mm, position ±0.10 mm |
+| Camera side plates | 6061-T651, type II anodised, 8 to 15 µm. Dimensions apply after anodising. Four M3-6H threads per plate, tap drill Ø2.5, cut before anodising |
+| Anything else | ISO 2768-m |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a snug sliding fit with no visible play:
