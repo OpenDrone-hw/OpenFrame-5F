@@ -107,6 +107,9 @@ middle plate by the carbon supplier, flush with the top face.
 The [A1 mini plate](print/rev2.3/OpenFrame-5F-rev2.3-TPU-A1mini.3mf) holds 9 parts for one frame, including the double VTX mount.
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
 Both sizes share the VTX files. Use the camera mounts for your frame size.
+
+The holes of the rev2.3 bumper are 1 mm too close together, also on the plate ([#31](https://github.com/OpenDrone-hw/OpenFrame-5F/issues/31)). Print the [rev2.2 bumper](print/rev2.2/Bumper.stl) and put an M3 washer under each screw: its holes are 4.8 mm.
+
 If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
