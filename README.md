@@ -32,7 +32,7 @@ The aluminium camera side plates are anodised gold (Pantone 7549 C).
 | Rev | Date | Used for | Files |
 |---|---|---|---|
 | rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
-| rev2 | 2026-10-20 | handoff packages rev F and rev G | [`releases/rev2`](releases/rev2) |
+| rev2 | 2026-10-20 | production parts | [`releases/rev2`](releases/rev2) |
 | rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts with the rev2.2 machined geometry | [`releases/rev2.3`](releases/rev2.3) |
 
@@ -45,11 +45,10 @@ See the [changelog](CHANGELOG.md) for design changes. Each export folder include
 | Editable workspace | [OpenDrone-V2, 5"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
 | Bill of materials | [`bom.csv`](bom.csv): assembly counts and kit sizes |
-| Standard | Incutec mechanical repository template |
 
 ## What is in a set
 
-These tables follow the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
+[`bom.csv`](bom.csv) lists every part with quantity and thickness, after the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
@@ -60,44 +59,9 @@ flowchart TB
   SET --> PAD["2 anti-slip pads"]
 ```
 
-**CNC carbon**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Arm | arm | 4 | 6 mm |
-| Base-Bot | plate | 1 | 3 mm |
-| Base-Top | plate | 1 | 3 mm |
-| Cross | cross | 1 | 6 mm |
-| Top | plate | 1 | 2.5 mm |
-
-**CNC aluminium**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Standoff-L | camera side plate | 1 | 7 mm |
-| Standoff-R | camera side plate | 1 | 7 mm |
-
-**Bought**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Standoff M3 F-F 20 OD5 | standoff | 4 |  |
-
 **Anti-slip pads**
 
-Two per frame, each a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 93.1 x 15.5 x 1.5 mm.
-
-**3D printed TPU**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Airtag/Antenna mount | mount | 1 |  |
-| Boot-L | arm boot | 2 |  |
-| Boot-R | arm boot | 2 |  |
-| Bumper | bumper | 1 |  |
-| Cam-Mount-L | camera soft mount | 1 |  |
-| Cam-Mount-R | camera soft mount | 1 |  |
-| VTX-Mount | air unit mount | 1 |  |
+Two per frame, each a 93.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing. The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 93.1 x 15.5 x 1.5 mm.
 
 Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M4-0) are pressed into the
 middle plate by the carbon supplier, flush with the top face.
@@ -118,19 +82,19 @@ One bag per frame: every screw and nut kind of the frame plus 2 spares
 (51 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
-| IPN | Item | Nylon patch | In the frame | In the bag | Where |
-|---|---|---|---|---|---|
-| `FAS-M4X12-BH-NP` | ISO 7380-1 M4x12 | yes | 4 | 6 | arms |
-| `FAS-M3X12-BH-NP` | ISO 7380-1 M3x12 | yes | 1 | 3 | centre through the cross |
-| `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 18 | 20 | camera side plates, standoff ends, AirTag/antenna mount |
-| `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 2 | 4 | bumper option |
-| `FAS-M3X22-SHCS` | ISO 4762 M3x22 | no | 4 | 6 | stack |
-| `FAS-M2X10-BH` | M2x10 button head | no | 4 | 6 | camera, 2 per side |
-| `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
-| `FAS-NUT-M3-NYL` | ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
-| `FRM-SO-5-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
+| Item | Nylon patch | In the frame | In the bag | Where |
+|---|---|---|---|---|
+| ISO 7380-1 M4x12 | yes | 4 | 6 | arms |
+| ISO 7380-1 M3x12 | yes | 1 | 3 | centre through the cross |
+| ISO 7380-1 M3x6 | yes | 18 | 20 | camera side plates, standoff ends, AirTag/antenna mount |
+| ISO 7380-1 M3x8 | yes | 2 | 4 | bumper option |
+| ISO 4762 M3x22 | no | 4 | 6 | stack |
+| M2x10 button head | no | 4 | 6 | camera, 2 per side |
+| ISO 10642 M2x5 | no | 4 | 6 | air unit |
+| ISO 10511 thin nylon lock nut M3 |  | 4 | 6 | stack |
+| standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-Motor screws (16 x M3x8) and the M5 prop nuts ship with the motors and props and are not frame hardware. The stack grommets ship with the boards, not in this bag.
+Motor screws and the M5 prop nuts ship with the motors and are not frame hardware. The stack grommets ship with the boards, not in this bag.
 
 [`bom.csv`](bom.csv) counts the hardware in the Onshape assembly, plus the M2 screws, which are not in the model.
 The kit differs from the model: M3x22 on the stack (the model has M3x20), 4 M2x10 for the camera and 4 M2x5 for the air unit (not in the model), 2 M3x8 for the bumper (the model's 18 include the 16 motor screws, which ship with the motors) and no grommets (they ship with the boards).
