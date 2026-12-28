@@ -62,7 +62,7 @@ Dimensions of the rev2.2 machined parts
 
 | Item | Value |
 |---|---|
-| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head flush, nut ends 0.48 mm above the underside |
+| Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush, nut ends 0.69 mm above the plate underside. 4 x M4-0: hole Ø5.4, seat Ø8.1 x 1.55, head Ø7.87 x 1.5 flush, shank 0.97, nut ends 0.48 mm above the underside |
 | Bolt holes Ø3 and Ø4 | +0.10/0 (Ø3.00 to 3.10, Ø4.00 to 4.10), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
 | Cross and arms | press fit, no visible play |
 
