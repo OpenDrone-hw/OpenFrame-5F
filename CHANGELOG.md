@@ -17,7 +17,7 @@ names and gives the kit sizes, as does the README.
 
 | Change from rev2.2 | Detail |
 |---|---|
-| Stack | ISO 4762 M3x22 with the thin nylon lock nut (was M3x20): the FC and ESC sat too close at the USB port. M3x22 is a non-standard length |
+| Stack | ISO 4762 M3x22 with the thin nylon lock nut (was M3x20). M3x22 is a non-standard length |
 | Grommets | not in the frame hardware bag: they ship with the boards |
 | Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws. Screws with TPU under the head are patched: the 2 antenna mount M3x6 and the bumper M3x8 gain a patch, so the bag has one M3x6 kind (18 + 2 spares) and 39 screws in 5 kinds (was 41 in 6) |
 
